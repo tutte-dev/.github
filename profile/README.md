@@ -7,8 +7,8 @@ It runs on Tutte's own models: **Tunny** for long, hard jobs and **Sprat** for q
 ### Get it
 
 - **Windows:** open Terminal and run `winget install Tutte`
-- **In your browser:** [open the workspace](https://tuttework-production.up.railway.app/try), no install needed
-- **Plans:** a free plan to try it, paid plans from £10 a month. See [pricing](https://tuttework-production.up.railway.app/pricing)
+- **In your browser:** [open the workspace](https://tutte.dev/try), no install needed
+- **Plans:** a free plan to try it, paid plans from £10 a month. See [pricing](https://tutte.dev/pricing)
 
 ### What it's for
 
@@ -22,4 +22,4 @@ Chats are encrypted and never used for training. The code that handles your data
 
 ---
 
-Made in the United Kingdom by Prismwell. [Security](https://tuttework-production.up.railway.app/security) · [Privacy](https://tuttework-production.up.railway.app/privacy) · [Terms](https://tuttework-production.up.railway.app/terms)
+Made in the United Kingdom by Prismwell. [Security](https://tutte.dev/security) · [Privacy](https://tutte.dev/privacy) · [Terms](https://tutte.dev/terms)
